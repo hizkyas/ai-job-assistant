@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      width: 300px;
+      margin: 0;
+      padding: 20px;
+      font-family: 'Inter', sans-serif;
+      background: #05070a;
+      color: white;
+    }
+    .header {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 15px;
+      background: linear-gradient(135deg, #7c4dff, #00e5ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .status {
+      padding: 10px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 13px;
+    }
+    .badge {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #00e5ff;
+      margin-right: 5px;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      margin-top: 15px;
+      background: #7c4dff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">AI Job Assistant</div>
+  <div class="status">
+    <span class="badge"></span>
+    Connected to Dashboard
+  </div>
+  <a href="http://localhost:3000" target="_blank" class="btn">Open Dashboard</a>
+</body>
+</html>

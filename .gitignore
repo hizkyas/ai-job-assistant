@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+venv/
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Next.js Build
+.next/
+out/
+build/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Extension
+extension/*.zip
+
+# API Keys (Safety)
+secrets.json
+.key
+*.pem

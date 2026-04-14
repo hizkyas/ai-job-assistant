@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+smolagents
+google-adk
+python-dotenv
+azure-identity
+azure-ai-inference
+pydantic
+requests
+beautifulsoup4
+lxml
+litellm
